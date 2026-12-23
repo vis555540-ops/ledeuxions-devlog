@@ -1,6 +1,6 @@
 # Rune Cave: our walk animation did not look like walking
 
-A short lesson from this week on Rune Cave, our browser pixel dungeon roguelite. We are a tiny team: one human designer (an architect) and AI helpers.
+A short lesson from this week on Rune Cave, our browser pixel dungeon roguelite. We are a tiny team: one human designer who works in architectural design and AI helpers.
 
 Our first walk animation was made by taking one hero sprite and shifting it by 1 pixel for each frame. On paper that is an animation. On screen it was nearly nothing. When we looked closer, two of the frames were pixel-identical. Not similar, identical.
 

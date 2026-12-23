@@ -1,6 +1,6 @@
 # Rune Cave: doors on the wall, key monsters, and a one-second wait
 
-Rune Cave is a pixel dungeon roguelite for the browser, played in portrait. We are a tiny team: one human designer (an architect) and AI helpers. Today's notes are about how you leave a room.
+Rune Cave is a pixel dungeon roguelite for the browser, played in portrait. We are a tiny team: one human designer who works in architectural design and AI helpers. Today's notes are about how you leave a room.
 
 **Doors are visible from the start.** Each room's doors now sit on the top wall as soon as you enter. You can see your way out while you fight.
 

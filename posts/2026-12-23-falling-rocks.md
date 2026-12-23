@@ -1,6 +1,6 @@
 # Rune Cave: falling rocks, fair warnings, and a second floor
 
-Notes from Rune Cave, our pixel dungeon roguelite for the browser, played in portrait. We are a tiny team: one human designer (an architect) and AI helpers.
+Notes from Rune Cave, our pixel dungeon roguelite for the browser, played in portrait. We are a tiny team: one human designer who works in architectural design and AI helpers.
 
 **Falling rocks.** Rocks now keep falling from the ceiling during fights. Each one shows a shadow on the floor about one second before it lands. The rule we set for ourselves: a rock never hits without a warning. If you get hit, you should be able to see that you had time to move.
 

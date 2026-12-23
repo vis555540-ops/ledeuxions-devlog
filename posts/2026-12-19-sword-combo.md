@@ -1,6 +1,6 @@
 # Rune Cave: a five-hit sword combo, and why fast taps stop at four
 
-We are a tiny team: one human designer (an architect by trade) and AI helpers. Right now we are building Rune Cave, a pixel dungeon roguelite that runs in the browser in portrait mode.
+We are a tiny team: one human designer who works in architectural design and AI helpers. Right now we are building Rune Cave, a pixel dungeon roguelite that runs in the browser in portrait mode.
 
 This week the attack button got a five-step sword combo. You tap, the hero swings, and if you tap again in time the next swing follows. The fifth hit is a gold-colored finisher that deals 3.75 damage, noticeably more than the earlier steps. The idea is simple: keep the rhythm and you get rewarded at the end.
 
