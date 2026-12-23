@@ -9,3 +9,4 @@ LeDeuxions is a one-person indie game studio: one human designer (an architect b
 - 2026-12-19 — [Rune Cave: a five-hit sword combo, and why fast taps stop at four](posts/2026-12-19-sword-combo.md)
 - 2026-12-21 — [Rune Cave: doors on the wall, key monsters, and a one-second wait](posts/2026-12-21-doors-and-keys.md)
 - 2026-12-22 — [Rune Cave: our walk animation did not look like walking](posts/2026-12-22-walk-animation.md)
+- 2026-12-23 — [Rune Cave: falling rocks, fair warnings, and a second floor](posts/2026-12-23-falling-rocks.md)
