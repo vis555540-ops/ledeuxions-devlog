@@ -10,3 +10,4 @@ LeDeuxions is a small indie game studio: one human designer, who works in archit
 - 2026-12-21 — [Rune Cave: doors on the wall, key monsters, and a one-second wait](posts/2026-12-21-doors-and-keys.md)
 - 2026-12-22 — [Rune Cave: our walk animation did not look like walking](posts/2026-12-22-walk-animation.md)
 - 2026-12-23 — [Rune Cave: falling rocks, fair warnings, and a second floor](posts/2026-12-23-falling-rocks.md)
+- 2026-12-24 — [Brace the House: the wooden beam that vanished](posts/2026-12-24-brace-the-house-lost-parts.md)
