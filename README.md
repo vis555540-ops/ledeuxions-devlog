@@ -12,3 +12,4 @@ LeDeuxions is a small indie game studio: one human designer, who works in archit
 - 2026-12-23 — [Rune Cave: falling rocks, fair warnings, and a second floor](posts/2026-12-23-falling-rocks.md)
 - 2026-12-24 — [Brace the House: the wooden beam that vanished](posts/2026-12-24-brace-the-house-lost-parts.md)
 - 2026-12-25 — [A practice game that was "just random": adding rules](posts/2026-12-25-jelly-rules.md)
+- 2026-12-26 — [What 30 quiet days did to six of our games](posts/2026-12-26-thirty-days.md)
