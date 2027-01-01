@@ -17,3 +17,4 @@ LeDeuxions is a small indie game studio: one human designer, who works in archit
 - 2026-12-29 — [Getting the sand lesson right in a kids' building game](posts/2026-12-29-getting-the-sand-lesson-right.md)
 - 2026-12-30 — [Twelve games, twelve AI labels](posts/2026-12-30-twelve-games-twelve-labels.md)
 - 2026-12-31 — [The caption has to be true](posts/2026-12-31-the-caption-has-to-be-true.md)
+- 2027-01-01 — [Read every file before you ship it](posts/2027-01-01-read-before-you-ship.md)
